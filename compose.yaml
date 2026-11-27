@@ -1,0 +1,12 @@
+services:
+  supportdesk:
+    build: .
+    ports:
+      - "127.0.0.1:5057:5057"
+    volumes:
+      - supportdesk-data:/data
+    environment:
+      COOKIE_SECURE: ${COOKIE_SECURE:-0}
+    restart: unless-stopped
+volumes:
+  supportdesk-data:
