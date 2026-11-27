@@ -2,6 +2,9 @@
 
 A self-hosted customer support workspace for small teams. Keep tickets, customer context, replies, and internal notes together, with a customer portal that works without an email provider.
 
+
+![Application interface with optional fictional demonstration data](docs/inbox.jpg)
+
 ## What works
 
 - Workspace registration, sign-in, hashed passwords, and session authentication.
