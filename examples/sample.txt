@@ -1,0 +1,1 @@
+Small tools can make text processing easier. This example demonstrates overlapping chunks with stable word offsets.
